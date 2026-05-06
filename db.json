@@ -1,0 +1,44 @@
+{
+    "cars": [
+        {
+            "id": "1",
+            "brand": "BMW",
+            "model": "M3",
+            "year": 2022,
+            "pricePerDay": 350,
+            "image": "",
+            "available": true,
+            "rentedBy": null,
+            "rentStart": null,
+            "rentEnd": null
+        },
+        {
+            "id": "2",
+            "brand": "Mercedes",
+            "model": "C-Class",
+            "year": 2023,
+            "pricePerDay": 300,
+            "image": "",
+            "available": true,
+            "rentedBy": null,
+            "rentStart": null,
+            "rentEnd": null
+        },
+        {
+            "id": "3",
+            "brand": "Audi",
+            "model": "A6",
+            "year": 2021,
+            "pricePerDay": 280,
+            "image": "",
+            "available": false,
+            "rentedBy": {
+                "name": "Jan Kowalski",
+                "email": "jan@example.com",
+                "phone": "600-100-200"
+            },
+            "rentStart": "2025-04-20",
+            "rentEnd": "2025-04-22"
+        }
+    ]
+}
